@@ -3,7 +3,7 @@
 import json
 import sqlite3
 from collections.abc import Callable
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any, TypedDict
@@ -54,10 +54,14 @@ class WorkflowState(TypedDict, total=False):
     committed: bool
 
 
+def _default_registry() -> Registry:
+    return METRICS
+
+
 @dataclass(frozen=True)
 class WorkflowDependencies:
     business_db: Path
-    registry: Registry = METRICS
+    registry: Registry = field(default_factory=_default_registry)
     invoker: StructuredInvoker | None = None
     sql_conn: sqlite3.Connection | None = None
     target_week: int | None = None
