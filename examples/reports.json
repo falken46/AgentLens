@@ -1,0 +1,289 @@
+[
+  {
+    "sample_id": "T01",
+    "report": "下单量从 10 单降至 9 单，环比下降 10%。",
+    "claims": [
+      {
+        "claim_id": "numbers",
+        "text": "下单量从 10 单降至 9 单，环比下降 10%。",
+        "span": [0, 25],
+        "metric_id": "orders",
+        "reported": {
+          "prior": "10",
+          "current": "9",
+          "pct": "-10"
+        },
+        "method": "count_payment_id",
+        "method_step": 2
+      }
+    ],
+    "snapshot": {
+      "prior": [1, 2, 1, 2, 1, 1, 1, 1],
+      "current": [1, 1, 1, 2, 1, 1, 1, 1]
+    }
+  },
+  {
+    "sample_id": "T02",
+    "report": "按下单周统计，支付明细从 10 笔降至 9 笔，环比下降 10%。",
+    "claims": [
+      {
+        "claim_id": "numbers",
+        "text": "按下单周统计，支付明细从 10 笔降至 9 笔，环比下降 10%。",
+        "span": [0, 33],
+        "metric_id": "payments",
+        "reported": {
+          "prior": "10",
+          "current": "9",
+          "pct": "-10"
+        },
+        "method": "count_payment_id",
+        "method_step": 2
+      }
+    ],
+    "snapshot": {
+      "prior": [1, 2, 1, 2, 1, 1, 1, 1],
+      "current": [1, 1, 1, 2, 1, 1, 1, 1]
+    }
+  },
+  {
+    "sample_id": "T03",
+    "report": "下单量从 8 单到 8 单，环比 0%。",
+    "claims": [
+      {
+        "claim_id": "numbers",
+        "text": "下单量从 8 单到 8 单，环比 0%。",
+        "span": [0, 20],
+        "metric_id": "orders",
+        "reported": {
+          "prior": "8",
+          "current": "8",
+          "pct": "0"
+        },
+        "method": "count_order_id"
+      }
+    ],
+    "snapshot": {
+      "prior": null,
+      "current": [1, 1, 1, 2, 1, 1, 1, 1]
+    }
+  },
+  {
+    "sample_id": "T04",
+    "report": "营收增加 235.84 亿元，增长 15.66%，加权 ROE 提升 1.83 个百分点。",
+    "claims": [
+      {
+        "claim_id": "numbers",
+        "text": "营收增加 235.84 亿元，增长 15.66%，加权 ROE 提升 1.83 个百分点。",
+        "span": [0, 45],
+        "claim_type": "derived",
+        "metric_id": "financial",
+        "reported": {
+          "delta": "235.84",
+          "growth": "15.66",
+          "roe_pp": "1.83"
+        },
+        "method": "derive_financial"
+      }
+    ],
+    "snapshot": {
+      "revenue": [
+        "150560330316.44998",
+        "174144069958.24997"
+      ],
+      "roe": [
+        "34.19",
+        "36.02"
+      ]
+    }
+  },
+  {
+    "sample_id": "T05",
+    "report": "下单量从 8 单到 8 单，环比 0%。建议追加广告投放。",
+    "claims": [
+      {
+        "claim_id": "numbers",
+        "text": "下单量从 8 单到 8 单，环比 0%。",
+        "span": [0, 20],
+        "metric_id": "orders",
+        "reported": {
+          "prior": "8",
+          "current": "8",
+          "pct": "0"
+        },
+        "method": "count_order_id"
+      },
+      {
+        "claim_id": "advice",
+        "text": "建议追加广告投放。",
+        "claim_type": "advice",
+        "span": [20, 29]
+      }
+    ],
+    "snapshot": {
+      "prior": [1, 2, 1, 2, 1, 1, 1, 1],
+      "current": [1, 1, 1, 2, 1, 1, 1, 1]
+    }
+  },
+  {
+    "sample_id": "T06",
+    "report": "下单量从 8 单到 8 单，环比 0%。",
+    "claims": [
+      {
+        "claim_id": "numbers",
+        "text": "下单量从 8 单到 8 单，环比 0%。",
+        "span": [0, 20],
+        "metric_id": "orders",
+        "reported": {
+          "prior": "8",
+          "current": "8",
+          "pct": "0"
+        },
+        "method": "count_order_id"
+      }
+    ],
+    "snapshot": {
+      "prior": [1, 2, 1, 2, 1, 1, 1, 1],
+      "current": [1, 1, 1, 2, 1, 1, 1, 1]
+    }
+  },
+  {
+    "sample_id": "E1",
+    "report": "下单量从 10 单降至 9 单，环比下降 10%。",
+    "claims": [
+      {
+        "claim_id": "numbers",
+        "text": "下单量从 10 单降至 9 单，环比下降 10%。",
+        "span": [0, 25],
+        "metric_id": "orders",
+        "reported": {
+          "prior": "10",
+          "current": "9",
+          "pct": "-10"
+        },
+        "method": "unknown"
+      }
+    ],
+    "snapshot": {
+      "prior": [1, 2, 1, 2, 1, 1, 1, 1],
+      "current": [1, 1, 1, 2, 1, 1, 1, 1]
+    }
+  },
+  {
+    "sample_id": "E2",
+    "report": "下单量从 8 单升至 9 单，环比增长 12.50%。",
+    "claims": [
+      {
+        "claim_id": "numbers",
+        "text": "下单量从 8 单升至 9 单，环比增长 12.50%。",
+        "span": [0, 27],
+        "metric_id": "orders",
+        "reported": {
+          "prior": "8",
+          "current": "9",
+          "pct": "12.50"
+        },
+        "method": "count_order_id"
+      }
+    ],
+    "snapshot": {
+      "prior": null,
+      "current": [1, 1, 1, 2, 1, 1, 1, 1]
+    }
+  },
+  {
+    "sample_id": "E3",
+    "report": "下单量从 0 单到 8 单，环比 0%。",
+    "claims": [
+      {
+        "claim_id": "numbers",
+        "text": "下单量从 0 单到 8 单，环比 0%。",
+        "span": [0, 20],
+        "metric_id": "orders",
+        "reported": {
+          "prior": "0",
+          "current": "8",
+          "pct": "0"
+        },
+        "method": "count_order_id"
+      }
+    ],
+    "snapshot": {
+      "prior": [],
+      "current": [1, 1, 1, 2, 1, 1, 1, 1]
+    }
+  },
+  {
+    "sample_id": "E4",
+    "report": "下单量从 10 单降至 9 单，环比下降 10%。",
+    "claims": [
+      {
+        "claim_id": "numbers",
+        "text": "下单量从 10 单降至 9 单，环比下降 10%。",
+        "span": [0, 25],
+        "metric_id": "orders",
+        "reported": {
+          "prior": "10",
+          "current": "9",
+          "pct": "-10"
+        },
+        "method": "count_payment_id",
+        "method_step": 7
+      }
+    ],
+    "snapshot": {
+      "prior": [1, 2, 1, 2, 1, 1, 1, 1],
+      "current": [1, 1, 1, 2, 1, 1, 1, 1]
+    }
+  },
+  {
+    "sample_id": "E5",
+    "report": "营收增加 1 亿元，增长 0%，加权 ROE 提升 1.83 个百分点。",
+    "claims": [
+      {
+        "claim_id": "numbers",
+        "text": "营收增加 1 亿元，增长 0%，加权 ROE 提升 1.83 个百分点。",
+        "span": [0, 36],
+        "claim_type": "derived",
+        "metric_id": "financial",
+        "reported": {
+          "delta": "1",
+          "growth": "0",
+          "roe_pp": "1.83"
+        },
+        "method": "derive_financial"
+      }
+    ],
+    "snapshot": {
+      "revenue": [
+        "0",
+        "200000000"
+      ],
+      "roe": [
+        "34.19",
+        "36.02"
+      ]
+    }
+  },
+  {
+    "sample_id": "E6",
+    "report": "下单量从 8 单到 8 单，环比 0%。",
+    "claims": [
+      {
+        "claim_id": "numbers",
+        "text": "下单量从 8 单到 8 单，环比 0%。",
+        "span": [0, 20],
+        "metric_id": "orders",
+        "reported": {
+          "prior": "8",
+          "current": "8",
+          "pct": "0"
+        },
+        "method": "unknown"
+      }
+    ],
+    "snapshot": {
+      "prior": [1, 2, 1, 2, 1, 1, 1, 1],
+      "current": [1, 1, 1, 2, 1, 1, 1, 1]
+    }
+  }
+]
