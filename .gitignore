@@ -42,3 +42,24 @@ build/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Additional local credentials, databases and backups
+*.p12
+*.pfx
+*.duckdb
+*.duckdb.*
+*.bak
+
+# Local exports, notes and service credentials
+credentials.json
+secrets.yaml
+secrets.yml
+*.zip
+*.tar.gz
+*.7z
+/notes/
+/traces/
+/account.json
+/runtime/
+/eval/datasets/e3/
+/eval/reports/
