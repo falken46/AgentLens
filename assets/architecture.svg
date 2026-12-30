@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1104 552" width="1104" height="552" role="img" aria-labelledby="title desc" font-family="Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <title id="title">AgentLens · 核验与重评</title>
+  <desc id="desc">按结构化主张和快照复算指标，结合必检清单和覆盖情况给出判定。保存批次后可复用证据重评策略并比较版本。轨迹诊断和 SQL 变异有独立入口。</desc>
+  <rect x="1" y="1" width="1102" height="550" rx="22" fill="#f6f7fc" stroke="#cbd2ea" stroke-width="2"/>
+  <rect x="36" y="27" width="40" height="40" rx="11" fill="#373477" stroke="none" stroke-width="1.5"/>
+  <g transform="translate(44 35) scale(1)" fill="none" stroke="white" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10l2 2 4-4"/></g>
+  <text x="91" y="56" font-size="26" fill="#22274d" font-weight="700" text-anchor="start">AgentLens</text>
+  <text x="1067" y="55" font-size="22" fill="#495574" font-weight="600" text-anchor="end">报告核验与离线重评</text>
+  <rect x="36" y="97" width="292" height="130" rx="15" fill="white" stroke="#cbd2ea" stroke-width="1.5"/>
+  <g transform="translate(58 118) scale(1.12)" fill="none" stroke="#5343b4" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M5 3h9l5 5v13H5zM14 3v5h5M9 12h6m-6 4h4"/></g>
+  <text x="97" y="140" font-size="24" fill="#22274d" font-weight="700" text-anchor="start">结构化输入</text>
+  <text x="58" y="174" font-size="19" fill="#495574" font-weight="500" text-anchor="start">原文、主张和数据快照</text>
+  <text x="58" y="206" font-size="17" fill="#5343b4" font-weight="500" text-anchor="start" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">adapters/structured.py</text>
+  <rect x="406" y="97" width="292" height="130" rx="15" fill="#373477" stroke="#373477" stroke-width="1.5"/>
+  <g transform="translate(428 118) scale(1.12)" fill="none" stroke="#d5d5ff" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10l2 2 4-4"/></g>
+  <text x="467" y="140" font-size="24" fill="white" font-weight="700" text-anchor="start">证据核验</text>
+  <text x="428" y="174" font-size="19" fill="#f2fffd" font-weight="500" text-anchor="start">检查覆盖与口径，复算指标</text>
+  <text x="428" y="206" font-size="17" fill="#d5d5ff" font-weight="500" text-anchor="start" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">service.py · verify</text>
+  <rect x="776" y="97" width="292" height="130" rx="15" fill="white" stroke="#cbd2ea" stroke-width="1.5"/>
+  <g transform="translate(798 118) scale(1.12)" fill="none" stroke="#5343b4" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2 3.7 5v6q0 7.4 8.3 11 8.3-3.6 8.3-11V5ZM8.5 11.5l2.5 2.6 5-5.2"/></g>
+  <text x="837" y="140" font-size="24" fill="#22274d" font-weight="700" text-anchor="start">汇总判定</text>
+  <rect x="798" y="153" width="66" height="26" rx="6" fill="#d5f5e8" stroke="none" stroke-width="1.5"/>
+  <text x="831.0" y="172" font-size="16" fill="#105845" font-weight="700" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">PASS</text>
+  <rect x="872" y="153" width="86" height="26" rx="6" fill="#ffefcc" stroke="none" stroke-width="1.5"/>
+  <text x="915.0" y="172" font-size="16" fill="#814809" font-weight="700" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">REVIEW</text>
+  <rect x="966" y="153" width="79" height="26" rx="6" fill="#ffe4e1" stroke="none" stroke-width="1.5"/>
+  <text x="1005.5" y="172" font-size="16" fill="#a32a30" font-weight="700" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">BLOCK</text>
+  <text x="798" y="206" font-size="17" fill="#5343b4" font-weight="500" text-anchor="start" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">policy.py</text>
+  <rect x="36" y="313" width="292" height="130" rx="15" fill="white" stroke="#cbd2ea" stroke-width="1.5"/>
+  <g transform="translate(58 334) scale(1.12)" fill="none" stroke="#5343b4" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M3 7h17l-4-4m4 14H3l4 4M6 11v2m6-2v2m6-2v2"/></g>
+  <text x="97" y="356" font-size="24" fill="#22274d" font-weight="700" text-anchor="start">版本比较</text>
+  <text x="58" y="390" font-size="19" fill="#495574" font-weight="500" text-anchor="start">变化、持平或不可比</text>
+  <text x="58" y="422" font-size="17" fill="#5343b4" font-weight="500" text-anchor="start" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">agentlens diff</text>
+  <rect x="406" y="313" width="292" height="130" rx="15" fill="white" stroke="#cbd2ea" stroke-width="1.5"/>
+  <g transform="translate(428 334) scale(1.12)" fill="none" stroke="#5343b4" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v17m-6 1h12M3 6h18M5 6l-4 9h8ZM19 6l-4 9h8Z"/></g>
+  <text x="467" y="356" font-size="24" fill="#22274d" font-weight="700" text-anchor="start">策略重评</text>
+  <text x="428" y="390" font-size="19" fill="#495574" font-weight="500" text-anchor="start">复用原批次的检查结果</text>
+  <text x="428" y="422" font-size="17" fill="#5343b4" font-weight="500" text-anchor="start" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">agentlens rejudge</text>
+  <rect x="776" y="313" width="292" height="130" rx="15" fill="white" stroke="#cbd2ea" stroke-width="1.5"/>
+  <g transform="translate(798 334) scale(1.12)" fill="none" stroke="#5343b4" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="M4 8v13h16V8M2 3h20v5H2zm7 10h6"/></g>
+  <text x="837" y="356" font-size="24" fill="#22274d" font-weight="700" text-anchor="start">保存核验批次</text>
+  <text x="798" y="390" font-size="19" fill="#495574" font-weight="500" text-anchor="start">检查项、证据引用与判定</text>
+  <text x="798" y="422" font-size="17" fill="#5343b4" font-weight="500" text-anchor="start" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace">storage.py</text>
+  <g transform="translate(336 171) rotate(0)" fill="#606ca7"><path d="M0 0H56" stroke="#606ca7" stroke-width="2.8" stroke-linecap="round"/><path d="M51 -6l11 6-11 6z"/></g>
+  <text x="367.0" y="159" font-size="17" fill="#495574" font-weight="600" text-anchor="middle">解析</text>
+  <g transform="translate(706 171) rotate(0)" fill="#606ca7"><path d="M0 0H56" stroke="#606ca7" stroke-width="2.8" stroke-linecap="round"/><path d="M51 -6l11 6-11 6z"/></g>
+  <text x="737.0" y="159" font-size="17" fill="#495574" font-weight="600" text-anchor="middle">证据</text>
+  <g transform="translate(921 235) rotate(90)" fill="#606ca7"><path d="M0 0H64" stroke="#606ca7" stroke-width="2.8" stroke-linecap="round"/><path d="M59 -6l11 6-11 6z"/></g>
+  <text x="934" y="276.0" font-size="18" fill="#495574" font-weight="600" text-anchor="start">保存</text>
+  <g transform="translate(768 385) rotate(180)" fill="#606ca7"><path d="M0 0H56" stroke="#606ca7" stroke-width="2.8" stroke-linecap="round"/><path d="M51 -6l11 6-11 6z"/></g>
+  <text x="737.0" y="373" font-size="17" fill="#495574" font-weight="600" text-anchor="middle">载入</text>
+  <g transform="translate(398 385) rotate(180)" fill="#606ca7"><path d="M0 0H56" stroke="#606ca7" stroke-width="2.8" stroke-linecap="round"/><path d="M51 -6l11 6-11 6z"/></g>
+  <text x="367.0" y="373" font-size="17" fill="#495574" font-weight="600" text-anchor="middle">对齐</text>
+  <rect x="36" y="472" width="1032" height="55" rx="12" fill="#e9e8fc" stroke="none" stroke-width="1.5"/>
+  <g transform="translate(58 488) scale(1)" fill="none" stroke="#373477" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="2" width="8" height="6" rx="1.5"/><path d="M12 8v4m-7 4v-4h14v4"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/></g>
+  <text x="99" y="507" font-size="19" fill="#373477" font-weight="700" text-anchor="start">独立入口</text>
+  <text x="269" y="507" font-size="19" fill="#22274d" font-weight="500" text-anchor="start">SQL 语义变异实验</text>
+  <text x="552" y="507" font-size="19" fill="#22274d" font-weight="500" text-anchor="start">Fin 财报证据复算</text>
+  <text x="821" y="507" font-size="19" fill="#22274d" font-weight="500" text-anchor="start">AgentRx 故障归因</text>
+</svg>
