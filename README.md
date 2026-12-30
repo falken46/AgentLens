@@ -58,6 +58,14 @@ uv run --locked agentlens diff "$batch/simulated" "$batch/current"
 
 每个批次包含 `manifest.json`、`check_manifest.json`、`coverage.json`、`findings.json` 和 `verdict.json`。重评时会校验文件摘要。样本缺失、输入或快照摘要不一致的记录列为不可比。请自行保留对应的输入快照，批次中只保存摘要和检查证据。
 
+## 离线核验 Fin 任务
+
+按[导入说明](src/agentlens/adapters/FIN_BUNDLE.md)在本地读取获授权的开发轨迹，在独立环境中运行各模块。轨迹包可能含原文和工具返回，请保存在私有目录。默认的周报核验命令保持不变。
+
+- [年报筛选](src/agentlens/checks/fin_screen.md)演示如何复算逐年选择和比较结果。显示值相同时要回到未舍入数值。
+- [预算诊断](src/agentlens/diagnosis/fin_closing.md)按请求发起前的状态复算可用额度。应用层回执不能证明供应商实际扣款。
+- [版本回归](src/agentlens/evaluation/FIN_REGRESSION.md)按匿名位置比较两个开发版本，附可直接运行的合成示例。
+
 ## 开发与验收
 
 ```powershell
